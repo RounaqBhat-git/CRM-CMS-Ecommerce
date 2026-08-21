@@ -1,0 +1,181 @@
+{
+  "users": [
+    {
+      "id": "59a2db3e-88e6-4c57-a825-cb9124755f58",
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "password": "$2b$10$7lm3f9pUxMxsS9vOD/scZO9vxe190O1aNH0HM/Lgzjo.I0g1ceH46",
+      "role": "admin",
+      "createdAt": "2026-08-06T11:09:36.192Z"
+    },
+    {
+      "id": "337cfc4c-42e2-44a9-8025-c00df09bfdeb",
+      "name": "Jane Employee",
+      "email": "employee@example.com",
+      "password": "$2b$10$p4PjEFdlJDeqRT2TARFii.qGQmaHVTqV47gLjGd/h9834E1CBzuRG",
+      "role": "employee",
+      "createdAt": "2026-08-06T11:13:47.629Z"
+    },
+    {
+      "id": "a8e3ff1f-3a9b-4359-a74c-c2be6a74ed67",
+      "name": "John Customer",
+      "email": "customer@example.com",
+      "password": "$2b$10$mVJIMvgK1sWR5MibhY9NB.K8QyvmnVScvTL7CSM084FOcianICbBe",
+      "role": "customer",
+      "createdAt": "2026-08-06T11:13:47.646Z",
+      "notes": [
+        {
+          "text": "Test note - checking persistence",
+          "createdAt": "2026-08-07T04:56:44.603Z"
+        },
+        {
+          "text": "Test note  -done",
+          "createdAt": "2026-08-07T05:10:25.861Z",
+          "authorName": "Admin User"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "2fb02da7-7182-4e8a-b872-8ef86d3f2a73",
+      "name": "Wireless Headphones",
+      "slug": "wireless-headphones",
+      "price": 79.99,
+      "description": "Premium over-ear wireless headphones with 30-hour battery life and active noise cancellation.",
+      "stock": 42,
+      "image": "/images/headphones.png",
+      "rating": 4.8,
+      "reviewCount": 128,
+      "createdAt": "2026-08-06T11:09:36.214Z"
+    },
+    {
+      "id": "52608246-a6c8-4752-ac20-0d07be53cc98",
+      "name": "Mechanical Keyboard",
+      "slug": "mechanical-keyboard",
+      "price": 129.99,
+      "description": "Compact TKL mechanical keyboard with Cherry MX Red switches and RGB backlighting.",
+      "stock": 18,
+      "image": "/images/mechanical_keyboard_plain.png",
+      "rating": 4.5,
+      "reviewCount": 96,
+      "createdAt": "2026-08-06T11:09:36.214Z"
+    },
+    {
+      "id": "2a414666-542e-48ce-a2d6-7997408e8e34",
+      "name": "USB-C Hub",
+      "slug": "usb-c-hub",
+      "price": 39.99,
+      "description": "7-in-1 USB-C hub with HDMI 4K, 3x USB 3.0, SD card reader, and 100W PD charging.",
+      "stock": 75,
+      "image": "/images/usb_c_hub_plain.png",
+      "rating": 4.5,
+      "reviewCount": 64,
+      "createdAt": "2026-08-06T11:09:36.214Z"
+    },
+    {
+      "id": "5bb10c3f-5403-4b0b-8d42-444fa802e681",
+      "name": "Ergonomic Mouse",
+      "slug": "ergonomic-mouse",
+      "price": 49.99,
+      "description": "Vertical ergonomic mouse designed to reduce wrist strain during long work sessions. Features 6 programmable buttons and a 1600 DPI optical sensor.",
+      "stock": 34,
+      "image": "/images/wireless_mouse_plain.png",
+      "rating": 4.0,
+      "reviewCount": 42,
+      "createdAt": "2026-08-07T03:55:33.204Z"
+    },
+    {
+      "id": "ee3db87d-4234-48e1-8162-76cbbeff4f21",
+      "name": "Monitor Stand",
+      "slug": "monitor-stand",
+      "price": 34.99,
+      "description": "Adjustable aluminium monitor stand with built-in USB 3.0 hub and cable management. Raises your screen to eye level and frees up desk space.",
+      "stock": 27,
+      "image": "/images/monitor_stand.png",
+      "rating": 4.3,
+      "reviewCount": 57,
+      "createdAt": "2026-08-07T03:55:33.226Z"
+    },
+    {
+      "id": "90f35f88-3c21-40e8-99ad-2930c8da6b7f",
+      "name": "Laptop Stand",
+      "slug": "laptop-stand",
+      "price": 29.99,
+      "description": "Foldable aluminium laptop stand compatible with all 11–17 inch laptops. Six adjustable height settings improve posture and airflow.",
+      "stock": 55,
+      "image": "/images/laptop_stand.png",
+      "rating": 4.6,
+      "reviewCount": 83,
+      "createdAt": "2026-08-07T03:55:33.226Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "91fbe7c5-b351-4622-91eb-05b9b459cd82",
+      "customerId": "a8e3ff1f-3a9b-4359-a74c-c2be6a74ed67",
+      "customerEmail": "customer@example.com",
+      "items": [
+        {
+          "productId": "2fb02da7-7182-4e8a-b872-8ef86d3f2a73",
+          "name": "Wireless Headphones",
+          "price": 79.99,
+          "quantity": 1
+        },
+        {
+          "productId": "52608246-a6c8-4752-ac20-0d07be53cc98",
+          "name": "Mechanical Keyboard",
+          "price": 129.99,
+          "quantity": 1
+        }
+      ],
+      "total": 209.98000000000002,
+      "status": "pending",
+      "createdAt": "2026-08-07T04:18:06.281Z"
+    },
+    {
+      "id": "82935f26-fe5a-4445-8ff8-4fdc6ac62b56",
+      "customerId": "a8e3ff1f-3a9b-4359-a74c-c2be6a74ed67",
+      "customerEmail": "customer@example.com",
+      "items": [
+        {
+          "productId": "2fb02da7-7182-4e8a-b872-8ef86d3f2a73",
+          "name": "Wireless Headphones",
+          "price": 79.99,
+          "quantity": 2
+        }
+      ],
+      "total": 159.98,
+      "status": "pending",
+      "createdAt": "2026-08-07T04:19:53.624Z"
+    }
+  ],
+  "content": [
+    {
+      "id": "ddc13442-2b54-44f2-82c6-0f4be5414ec7",
+      "title": "Welcome to Our Store",
+      "slug": "welcome-to-our-store",
+      "type": "blog",
+      "category": "Guides",
+      "readTime": 4,
+      "body": "We are thrilled to launch our new online store!\n\nHere you will find a curated selection of premium tech accessories — headphones, keyboards, hubs, and more.\n\nOur mission is simple: bring you quality products at fair prices, with fast shipping and excellent support.\n\nStay tuned for new arrivals every week.",
+      "excerpt": "We are excited to launch our new online store with a curated selection of premium tech accessories.",
+      "status": "published",
+      "publishedAt": "2024-05-20T00:00:00.000Z",
+      "createdAt": "2026-08-06T11:09:36.214Z"
+    },
+    {
+      "id": "7024fded-ef55-4d91-a7de-e749183b4272",
+      "title": "Top 5 Must-Have Accessories",
+      "slug": "top-5-wfh-accessories",
+      "type": "blog",
+      "category": "Tips",
+      "readTime": 6,
+      "body": "Working from home is now the norm for many of us. Here are the top 5 accessories that will make your home office more productive:\n\n1. Mechanical Keyboard — tactile feedback keeps you in the zone.\n2. Quality Headphones — block out distractions with noise cancellation.\n3. USB-C Hub — connect all your devices through a single cable.\n4. Ergonomic Mouse — reduce wrist strain during long sessions.\n5. Monitor Stand — improve posture and free up desk space.\n\nInvest in your workspace — it pays dividends every day.",
+      "excerpt": "Upgrade your workspace with these top-rated tech accessories loved by our community.",
+      "status": "published",
+      "publishedAt": "2024-05-18T00:00:00.000Z",
+      "createdAt": "2026-08-06T11:09:36.214Z"
+    }
+  ]
+}
